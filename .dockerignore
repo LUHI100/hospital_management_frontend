@@ -1,0 +1,22 @@
+node_modules
+npm-debug.log*
+yarn-error.log*
+.pnpm-store
+
+# Build outputs
+/dist
+
+# VCS and IDE
+.git
+.gitignore
+.vscode
+.idea
+
+# Local env/config
+.env
+.env.*
+*.local
+
+# Docker files not needed in context
+Dockerfile
+docker-compose*.yml
